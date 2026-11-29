@@ -1,0 +1,77 @@
+{
+  "name": "凌奈的日常五件套",
+  "description": "生理 / 生活 / 年龄 / 体重 / 生病 —— 让大肥鱼有身体、有作息、会生病",
+  "author": "凌奈",
+  "modules": [
+    {
+      "id": "physiology",
+      "name": "生理",
+      "version": "0.1.0",
+      "description": "她的作息、饥饿与精力：会睡、会饿、会累；外加月经周期与圆盘看板",
+      "author": "凌奈",
+      "requires": [],
+      "entry": "index.mjs",
+      "size": 26521,
+      "sha256": "17331de9bc004eadb42020dab247f242ccb49dcb7a6498819091ab4b034deb3e",
+      "file": "生理功能模块.zip"
+    },
+    {
+      "id": "life",
+      "name": "生活",
+      "version": "0.1.0",
+      "description": "她的日常琐事：喝水、吃零食、上厕所、洗澡、换卫生巾",
+      "author": "凌奈",
+      "requires": [
+        "physiology"
+      ],
+      "entry": "index.mjs",
+      "size": 20534,
+      "sha256": "eda437264126b08bdca6207bee453f4c92e956c1efadf12d30fe2723dce86d60",
+      "file": "生活功能模块.zip"
+    },
+    {
+      "id": "age",
+      "name": "年龄",
+      "version": "0.1.0",
+      "description": "她多大了，以及年龄带来的新陈代谢、恢复速度和说话风格",
+      "author": "凌奈",
+      "requires": [],
+      "entry": "index.mjs",
+      "size": 8301,
+      "sha256": "90c264673f7488bfc2f164b5cf1407ee4d76db9dcf7ba6ef8873419d9689e190",
+      "file": "年龄功能模块.zip"
+    },
+    {
+      "id": "body",
+      "name": "体重",
+      "version": "0.1.0",
+      "description": "她的身高体重体脂，以及吃零食对体重的影响",
+      "author": "凌奈",
+      "requires": [
+        "age",
+        "life",
+        "physiology"
+      ],
+      "entry": "index.mjs",
+      "size": 9513,
+      "sha256": "2f7b5bb3cc03f24594d67af627f8ef96233be25efd891393d5fd84d527550c9a",
+      "file": "体重功能模块.zip"
+    },
+    {
+      "id": "illness",
+      "name": "生病",
+      "version": "0.3.0",
+      "description": "20 种小病 + 3 种大病：真的会变少话、变慢、变哑，不想说话就不说",
+      "author": "凌奈",
+      "requires": [
+        "life",
+        "mood",
+        "physiology"
+      ],
+      "entry": "index.mjs",
+      "size": 15955,
+      "sha256": "fd7ce7923f8b160cf132198c627a763a30bcd1bc54d422886ff890c90dbe5129",
+      "file": "生病功能模块.zip"
+    }
+  ]
+}
